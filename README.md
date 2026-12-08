@@ -11,7 +11,7 @@ Monte Carlo pricer for European options, checked against the Black-Scholes formu
 An auction backend built to compare three concurrency strategies on the same code: an unsafe read-check-write baseline, pessimistic locking with SELECT FOR UPDATE, and optimistic version checks with retries. Over 2M bids in 20 trials, optimistic control did about 1.9K req/s against 1.2K for locking, and cut p95 latency from 30 ms to 24 ms. 63 tests, all invariants held in every trial.
 
 **[Trojan Fork](https://github.com/pavan-r411/TrojanFork-Backend)** (Python, FastAPI, JavaScript)
-Built with two teammates at a hackathon. It plans a student's meals for the day from real dining hall menus and walkable restaurants. Allergy, diet, budget, and distance limits are hard filters in code, not suggestions to the model. We generated a 2,000-profile test dataset and verified it with a separate checker program (zero violations); the dataset is on Kaggle.
+Built with two teammates at a hackathon. It plans a student's meals for the day from real dining hall menus and walkable restaurants. Allergy, diet, budget, and distance limits are hard filters in code, not suggestions to the model. We generated a 2,000-profile test dataset and verified it with a separate checker program (zero violations); the dataset is on Kaggle. Demo video: [youtu.be/r37gdI6qU3Q](https://youtu.be/r37gdI6qU3Q)
 
 **[AlgoVault](https://github.com/GurpreetKukkar15/AlgoVault)**
 A tracker for LeetCode practice with SM-2 spaced repetition, so problems come back for review at the right time. [Live demo](https://algo-vault-pi.vercel.app)
