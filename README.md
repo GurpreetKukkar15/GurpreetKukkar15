@@ -1,32 +1,34 @@
-# Hi, I'm Gurpreet Kukkar
+# Gurpreet Kukkar
 
-**M.S. Computer Science @ USC** | **Software Engineer**  
-**Backend systems, databases, distributed systems, and applied AI**
+MS Computer Science at USC, graduating December 2026. I work mostly in Python and C, on databases, concurrency, and performance. Looking for full-time software engineering roles starting in 2027. Based in Los Angeles, open to relocating anywhere in the US.
 
-I'm building reliable software across the stack, from persistent TCP services and transaction-safe APIs to document intelligence and AI-powered web applications. I'm currently seeking full-time software engineering roles starting in **2027**.
+## Projects
 
-## Featured work
+**[Parallel Monte Carlo Option Pricing](https://github.com/GurpreetKukkar15/parallel-mc-option-pricing)** (C, OpenMP)
+Monte Carlo pricer for European options, checked against the Black-Scholes formula. The random number generator is seeded per block of paths, so the output is bit-identical no matter how many threads run it; a 216-case test proves that. On a full 64-core CARC node it runs 60.25x faster than the serial version. Error falls as 1/sqrt(N), measured slope -0.501 against the theoretical -0.5.
 
-| Project | What I built |
-| --- | --- |
-| [Transaction-Safe Bidding Platform](https://github.com/GurpreetKukkar15/Transaction-safe-bidding-platform) | FastAPI and PostgreSQL auction backend comparing pessimistic locking with optimistic concurrency control across 63 tests and 2M benchmark bids. |
-| [Concurrent KV Store](https://github.com/GurpreetKukkar15/concurrent-kv-store) | Persistent TCP key-value store in C with a custom hash table, thread pool, networking, write-ahead logging, and crash recovery. |
-| [DocLens](https://github.com/GurpreetKukkar15/DocLens) | Multi-document RAG application with page-level citations, cross-document synthesis, Qdrant, FastAPI, and React. |
-| [AlgoVault](https://github.com/GurpreetKukkar15/AlgoVault) | Full-stack LeetCode tracker with spaced-repetition flashcards, AI-assisted pattern analysis, JWT authentication, and analytics. |
+**[Transaction-Safe Real-Time Bidding Platform](https://github.com/GurpreetKukkar15/Transaction-safe-bidding-platform)** (Python, FastAPI, PostgreSQL)
+An auction backend built to compare three concurrency strategies on the same code: an unsafe read-check-write baseline, pessimistic locking with SELECT FOR UPDATE, and optimistic version checks with retries. Over 2M bids in 20 trials, optimistic control did about 1.9K req/s against 1.2K for locking, and cut p95 latency from 30 ms to 24 ms. 63 tests, all invariants held in every trial.
 
-## Technologies
+**[Trojan Fork](https://github.com/GurpreetKukkar15)** (Python, FastAPI, JavaScript)
+Built with two teammates at a hackathon. It plans a student's meals for the day from real dining hall menus and walkable restaurants. Allergy, diet, budget, and distance limits are hard filters in code, not suggestions to the model. We generated a 2,000-profile test dataset and verified it with a separate checker program (zero violations); the dataset is on Kaggle.
 
-**Languages:** Python, C/C++, JavaScript, TypeScript  
-**Backend:** FastAPI, Flask, Node.js, PostgreSQL, Redis  
-**AI:** PyTorch, LangChain, RAG, FAISS, Qdrant, Hugging Face  
-**Frontend and tools:** React, Next.js, Unity, Docker, Git, Linux
+**[AlgoVault](https://github.com/GurpreetKukkar15/AlgoVault)**
+A tracker for LeetCode practice with SM-2 spaced repetition, so problems come back for review at the right time. Live: algo-vault-pi.vercel.app
 
-## GitHub activity
+**[DocLens](https://github.com/GurpreetKukkar15/DocLens)**
+Ask questions across several PDFs and get answers with page-level citations, plus a synthesis of themes across documents. Live: doc-lens.vercel.app
 
-![Gurpreet's GitHub stats](https://github-readme-stats.vercel.app/api?username=GurpreetKukkar15&show_icons=true&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GurpreetKukkar15&layout=compact&hide_border=true)
+## In progress
 
-## Connect
+**[concurrent-kv-store](https://github.com/GurpreetKukkar15/concurrent-kv-store)** (C)
+A TCP key-value store I am building to learn socket programming and concurrency properly. First milestone works: a server that handles concurrent clients and GET/SET/DELETE over a custom hash table.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gurpreetkukkar15)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kukkar@usc.edu)
+## What I use
+
+Python, C, SQL. FastAPI and PostgreSQL for backends. Docker, Git, Linux. OpenMP for parallel work. pytest for testing.
+
+## Contact
+
+LinkedIn: linkedin.com/in/gurpreetkukkar15
+Email: Gurpreetkukkar715@gmail.com
