@@ -14,10 +14,10 @@ An auction backend built to compare three concurrency strategies on the same cod
 Built with two teammates at a hackathon. It plans a student's meals for the day from real dining hall menus and walkable restaurants. Allergy, diet, budget, and distance limits are hard filters in code, not suggestions to the model. We generated a 2,000-profile test dataset and verified it with a separate checker program (zero violations); the dataset is on Kaggle.
 
 **[AlgoVault](https://github.com/GurpreetKukkar15/AlgoVault)**
-A tracker for LeetCode practice with SM-2 spaced repetition, so problems come back for review at the right time. Live: algo-vault-pi.vercel.app
+A tracker for LeetCode practice with SM-2 spaced repetition, so problems come back for review at the right time. [Live demo](https://algo-vault-pi.vercel.app)
 
 **[DocLens](https://github.com/GurpreetKukkar15/DocLens)**
-Ask questions across several PDFs and get answers with page-level citations, plus a synthesis of themes across documents. Live: doc-lens.vercel.app
+Ask questions across several PDFs and get answers with page-level citations, plus a synthesis of themes across documents. [Live demo](https://doc-lens.vercel.app)
 
 ## What I use
 
