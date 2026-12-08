@@ -22,7 +22,7 @@ Ask questions across several PDFs and get answers with page-level citations, plu
 ## In progress
 
 **[concurrent-kv-store](https://github.com/GurpreetKukkar15/concurrent-kv-store)** (C)
-A TCP key-value store I am building to learn socket programming and concurrency properly. First milestone works: a server that handles concurrent clients and GET/SET/DELETE over a custom hash table.
+A TCP server in C, my learning project for socket programming and concurrency. First milestone works: the server accepts a client and completes a handshake. The key-value store itself (GET/SET/DELETE over a hash table) is the next milestone, tracked in the repo's own TODO list.
 
 ## What I use
 
